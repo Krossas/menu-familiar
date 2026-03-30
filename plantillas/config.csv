@@ -1,0 +1,9 @@
+clave,valor
+max_tiempo_rapido,25
+dias_semana,7
+ventana_sin_repetir_ingrediente,2
+proteinas_a_rotar,pollo|salmon|ternera|huevo|cerdo|legumbres|atun|pavo|merluza|bacalao
+perfiles_cena_si_comida_proteina,verdura|pescado
+perfiles_cena_si_comida_pescado,proteina|mixto|legumbres
+perfiles_cena_si_comida_verdura,proteina|pescado|mixto|legumbres
+perfiles_cena_si_comida_legumbres,verdura|proteina|pescado

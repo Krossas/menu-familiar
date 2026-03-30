@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Eliminar el flash azul al pulsar en Android */
+* {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+/* Scroll suave en iOS */
+html {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Evitar zoom automático en inputs de iOS (requiere font-size >= 16px) */
+input,
+select,
+textarea {
+  font-size: 16px;
+}

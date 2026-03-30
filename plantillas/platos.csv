@@ -1,0 +1,55 @@
+id,nombre,tipo,tiempo_min,perfil,ingrediente_principal,nino_ok,tags,notas,activo
+1,Pollo al horno con verduras de temporada,comida,40,proteina,pollo,TRUE,horno|batch|nino,Se puede hacer el doble y guardar para el día siguiente,TRUE
+2,Salmón a la plancha con espárragos,comida,20,pescado,salmon,FALSE,rapido|plancha|omega3,Con unas gotas de limón y AOVE. El niño puede comer el salmón solo,TRUE
+3,Albóndigas de ternera con tomate casero,comida,45,proteina,ternera,TRUE,batch|nino|tomate,El tomate se puede hacer en cantidad y congelar,TRUE
+4,Lentejas con verduras,comida,40,legumbres,lentejas,TRUE,batch|legumbres|fibra,Sin chorizo para mantenerlo limpio. Añadir comino,TRUE
+5,Merluza al horno con patata y cebolla,comida,35,pescado,merluza,TRUE,horno|nino,Patata moderada. El niño suele aceptarla bien,TRUE
+6,Garbanzos con espinacas y huevo poché,comida,25,legumbres,garbanzos,FALSE,rapido|legumbres|hierro,Proteína completa con el huevo. Muy nutritivo,TRUE
+7,Pechuga de pavo a la plancha con ensalada,comida,20,proteina,pavo,FALSE,rapido|plancha|bajo_hidrato,Ensalada con aguacate y tomate cherry,TRUE
+8,Rape con gambas al ajillo,comida,30,pescado,rape,FALSE,plancha|marisco,Ocasional por precio. Muy proteico,TRUE
+9,Pollo al curry con arroz integral,comida,35,proteina,pollo,TRUE,nino|arroz|curry,Curry suave para el niño. Arroz integral en poca cantidad,TRUE
+10,Tortilla española con ensalada verde,comida,25,proteina,huevo,TRUE,rapido|nino|sin_gluten,Tortilla jugosa. Ensalada con AOVE y vinagre de manzana,TRUE
+11,Dorada a la sal,comida,40,pescado,dorada,TRUE,horno|nino|sin_gluten,Muy fácil y muy limpia. El niño la acepta bien,TRUE
+12,Ternera salteada con brócoli y sésamo,comida,25,proteina,ternera,FALSE,rapido|wok|bajo_hidrato,Al estilo asiático ligero. Sin salsa de soja en exceso,TRUE
+13,Bacalao con pisto,comida,30,pescado,bacalao,TRUE,nino|tomate|verdura,El pisto se puede tener hecho de antelación,TRUE
+14,Pollo en pepitoria,comida,50,proteina,pollo,TRUE,batch|nino|almendras,Salsa con almendras y azafrán. Se mejora de un día para otro,TRUE
+15,Revuelto de setas y gambas,comida,20,proteina,huevo,FALSE,rapido|setas|temporada,Con huevo campero. Rápido y muy sabroso,TRUE
+16,Muslos de pollo al limón con judías verdes,comida,45,proteina,pollo,TRUE,horno|nino|fibra,Fácil de hacer. El niño puede separar el pollo de las judías,TRUE
+17,Salmón al horno con costra de hierbas,comida,25,pescado,salmon,FALSE,horno|omega3|rapido,Costra de perejil y ajo. Muy aromático,TRUE
+18,Estofado de ternera con verduras,comida,60,proteina,ternera,TRUE,batch|nino|olla,Olla normal o exprés. Congela bien,TRUE
+19,Lubina a la plancha con verduras asadas,comida,30,pescado,lubina,TRUE,plancha|nino|bajo_hidrato,Verduras al horno mientras se hace el pescado,TRUE
+20,Ensalada de garbanzos con atún y pimiento,comida,10,legumbres,garbanzos,FALSE,sin_coccion|rapido|fibra,Solo mezclar. Aliñar con AOVE y limón,TRUE
+21,Tortilla de verduras,cena,20,proteina,huevo,TRUE,rapido|nino|sin_gluten,Con pimiento rojo y calabacín. El niño puede comer solo el huevo,TRUE
+22,Crema de calabaza con semillas de girasol,cena,30,verdura,calabaza,TRUE,batch|nino|sopa,Congela perfectamente. Tostadas las semillas al final,TRUE
+23,Ensalada de pollo asado y aguacate,cena,15,proteina,pollo,FALSE,rapido|sin_coccion|bajo_hidrato,Aprovechar pollo sobrante del día anterior,TRUE
+24,Gazpacho con jamón serrano,cena,10,verdura,tomate,FALSE,sin_coccion|rapido|temporada,Solo en temporada con tomate bueno,TRUE
+25,Pavo a la plancha con pisto,cena,25,proteina,pavo,TRUE,rapido|nino|verdura,Pisto hecho de antelación,TRUE
+26,Revuelto de espinacas y queso feta,cena,15,proteina,huevo,FALSE,rapido|sin_gluten|calcio,Con huevo campero y pizca de nuez moscada,TRUE
+27,Sopa de pollo con fideos de arroz,cena,30,proteina,pollo,TRUE,nino|sopa|reconfortante,Muy buena cuando el niño está delicado,TRUE
+28,Crema de brócoli con almendras tostadas,cena,25,verdura,brocoli,FALSE,batch|fibra|calcio,Las almendras dan textura y grasa buena,TRUE
+29,Ensalada niçoise,cena,20,pescado,atun,FALSE,rapido|sin_coccion|omega3,Con huevo cocido y judías verdes al dente,TRUE
+30,Huevos al plato con tomate y pimiento,cena,20,proteina,huevo,TRUE,rapido|nino|sin_gluten,Clásico sano. El niño suele aceptarlo bien,TRUE
+31,Crema de zanahoria y jengibre,cena,25,verdura,zanahoria,TRUE,batch|nino|sopa,El jengibre se puede reducir para el niño,TRUE
+32,Pechuga de pollo en tiras con salteado de verduras,cena,20,proteina,pollo,TRUE,rapido|wok|nino,Rápido en wok o sartén grande. Versátil,TRUE
+33,Tortilla de atún y pimiento,cena,15,proteina,huevo,TRUE,rapido|nino|sin_gluten,Clásica y rápida. El niño la acepta casi siempre,TRUE
+34,Vichyssoise,cena,30,verdura,puerro,FALSE,batch|frio|temporada,Crema de puerro fría. Solo en verano,TRUE
+35,Caballa en conserva con ensalada de tomate,cena,10,pescado,caballa,FALSE,sin_coccion|rapido|omega3|economico,Omega 3 de alta calidad a bajo precio,TRUE
+36,Espinacas salteadas con ajo y huevo pochado,cena,15,verdura,espinacas,FALSE,rapido|hierro|sin_gluten,Hierro + vitamina C del limón para absorberlo,TRUE
+37,Pimiento relleno de atún y huevo,cena,20,proteina,atun,TRUE,nino|sin_gluten|rapido,El niño puede comer el relleno solo si no quiere el pimiento,TRUE
+38,Sopa de verduras con garbanzos,cena,35,legumbres,garbanzos,TRUE,batch|nino|fibra|sopa,Muy completa. Añadir cúrcuma,TRUE
+39,Aguacate relleno de gambas,cena,10,pescado,aguacate,FALSE,sin_coccion|rapido|omega3|grasas_buenas,Con unas gotas de limón y pimienta,TRUE
+40,Macedonia de fruta con yogur griego y nueces,merienda,5,fruta,fruta,TRUE,sin_coccion|rapido|nino|dulce_natural,Fruta de temporada. Las nueces dan grasa buena,TRUE
+41,Tostada integral con aguacate y huevo cocido,merienda,10,proteina,aguacate,FALSE,rapido|grasas_buenas,Para meriendas tardías con más hambre,TRUE
+42,Yogur griego con frutos rojos y semillas de chía,merienda,5,proteina,yogur,TRUE,sin_coccion|rapido|nino|antioxidantes,Las semillas de chía aportan omega 3,TRUE
+43,Manzana con mantequilla de almendra,merienda,3,fruta,manzana,TRUE,sin_coccion|rapido|nino|grasas_buenas,Mantequilla de almendra sin azúcar añadido,TRUE
+44,Hummus con palitos de zanahoria y pepino,merienda,5,legumbres,garbanzos,TRUE,sin_coccion|rapido|nino|fibra,Hummus casero o de calidad. Sin pan,TRUE
+45,Plátano con nueces,merienda,2,fruta,platano,TRUE,sin_coccion|rapido|nino|energia,Merienda rápida para el niño antes de actividad física,TRUE
+46,Queso fresco con tomate y AOVE,merienda,5,proteina,queso,FALSE,sin_coccion|rapido|calcio,Con orégano y pimienta negra,TRUE
+47,Salsa tzatziki,salsa,10,verdura,yogur,TRUE,sin_coccion|frio|nino,Yogur griego + pepino + ajo + menta. Para carnes a la plancha,TRUE
+48,Guacamole casero,salsa,10,verdura,aguacate,TRUE,sin_coccion|nino|grasas_buenas,Sin mayonesa. Solo aguacate limón cebolleta y cilantro,TRUE
+49,Salsa de yogur con hierbas,salsa,5,verdura,yogur,TRUE,sin_coccion|rapido|nino,Yogur griego con eneldo perejil y limón. Para pescados,TRUE
+50,Pesto ligero,salsa,10,verdura,albahaca,FALSE,sin_coccion|italiano,Con menos queso y más nueces en lugar de piñones,TRUE
+51,Salsa de tomate casera,salsa,30,verdura,tomate,TRUE,batch|nino|base,La base de muchos platos. Hacer en cantidad y congelar,TRUE
+52,Vinagreta de mostaza y miel,salsa,5,verdura,mostaza,FALSE,sin_coccion|rapido|ensalada,Para ensaladas de pollo o lechugas amargas,TRUE
+53,Salsa de aguacate y limón,salsa,5,verdura,aguacate,TRUE,sin_coccion|rapido|nino|grasas_buenas,Más ligera que el guacamole. Para pescados y verduras,TRUE
+54,Chimichurri suave,salsa,10,verdura,perejil,FALSE,sin_coccion|argentina|carnes,Para carnes a la plancha. Sin exceso de ajo,TRUE
