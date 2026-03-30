@@ -22,7 +22,7 @@ App de planificación de menús semanales para toda la familia.
    - Renombra la hoja como `platos`
 3. Crea una **hoja 2** y repite con `config.csv`
    - Renómbrala `config`
-4. Comparte el Sheets con tu mujer desde el botón "Compartir" (acceso de edición)
+4. Comparte el Sheets desde el botón "Compartir" (acceso de edición)
 
 ### 1.2 Publicar el Sheets como CSV
 
